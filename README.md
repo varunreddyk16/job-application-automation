@@ -40,7 +40,7 @@ Job_Application_Automation/
 Clone repository:
 
 ```bash
-git clone YOUR_REPO_URL
+git clone https://github.com/varunreddyk16/job-application-automation.git
 ```
 
 Install dependencies:
